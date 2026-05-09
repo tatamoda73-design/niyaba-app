@@ -1,0 +1,23 @@
+{
+  "name": "niyaba-naqd-platform",
+  "version": "1.0.0",
+  "description": "نيابة النقض - النظام الذكي للبحث الجنائي",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "make": "electron-forge make"
+  },
+  "author": "Hosni Safwat Abd El mageed",
+  "license": "ISC",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.3.1",
+    "@electron-forge/maker-deb": "^7.3.1",
+    "@electron-forge/maker-rpm": "^7.3.1",
+    "@electron-forge/maker-squirrel": "^7.3.1",
+    "@electron-forge/maker-zip": "^7.3.1",
+    "electron": "^28.3.3"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
